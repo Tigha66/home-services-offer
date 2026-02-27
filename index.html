@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Missed Call → Booked Job | Home Services AI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); }
+  </style>
+</head>
+<body class="gradient-bg min-h-screen text-white">
+  <!-- Header -->
+  <header class="border-b border-slate-700 px-6 py-4">
+    <div class="max-w-7xl mx-auto">
+      <h1 class="text-2xl font-bold">🏠 Missed Call → Booked Job</h1>
+      <p class="text-slate-400 text-sm">Home Services AI Assistant</p>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="px-6 py-12 text-center">
+    <h2 class="text-4xl font-bold mb-4">Never Miss Another Call</h2>
+    <p class="text-xl text-slate-300 mb-8">Turn missed calls into booked jobs—24/7</p>
+    <a href="#offer" class="inline-block bg-orange-500 px-8 py-4 rounded-xl font-bold">See Offer →</a>
+  </section>
+
+  <!-- One Page Offer -->
+  <section id="offer" class="px-6 py-12 bg-slate-800">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-8">📋 One-Page Offer</h2>
+      
+      <div class="bg-slate-900 rounded-2xl p-8 border border-orange-500">
+        <h3 class="text-2xl font-bold text-orange-400 mb-4">Missed Call + Lead Booking Assistant (Home Services)</h3>
+        
+        <ul class="space-y-2 mb-6">
+          <li>✅ Texts every missed caller in under 60 seconds</li>
+          <li>✅ Qualifies the job (service, address/ZIP, urgency, photos)</li>
+          <li>✅ Books a service window or schedules a callback</li>
+          <li>✅ Sends reminders + reduces no-shows</li>
+          <li>✅ Logs everything + notifies your team instantly</li>
+        </ul>
+
+        <div class="grid md:grid-cols-2 gap-4 mb-6">
+          <div class="bg-slate-800 p-4 rounded-xl">
+            <p class="text-slate-400 text-sm">Setup (one-time)</p>
+            <p class="text-3xl font-bold text-orange-400">$1,250</p>
+          </div>
+          <div class="bg-slate-800 p-4 rounded-xl">
+            <p class="text-slate-400 text-sm">Monthly</p>
+            <p class="text-3xl font-bold text-orange-400">$499<span class="text-sm">/mo</span></p>
+          </div>
+        </div>
+
+        <p class="text-center text-orange-400 font-bold">Optional: $35 per booked job</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scripts -->
+  <section class="px-6 py-12">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-8">📜 Scripts</h2>
+      
+      <div class="space-y-6">
+        <!-- A: Missed Call SMS -->
+        <div class="bg-slate-800 rounded-xl p-6">
+          <h3 class="font-bold text-lg mb-4">A) Missed-Call SMS (Automatic)</h3>
+          <div class="bg-slate-900 p-4 rounded-lg font-mono text-sm">
+            <p class="text-orange-400 mb-2">// Immediate text:</p>
+            <p>"Hi! Sorry we missed your call—this is the scheduling assistant for {{BusinessName}}. What do you need help with?</p>
+            <p class="text-green-400 mt-2">1. HVAC  2) Plumbing  3) Electrical  4) Other"</p>
+          </div>
+          <div class="bg-slate-900 p-4 rounded-lg font-mono text-sm mt-4">
+            <p class="text-orange-400 mb-2">// If they reply:</p>
+            <p>"Got it. Is this an emergency? (Y/N)"</p>
+            <p class="mt-2">"Thanks—what's the service address or ZIP code?"</p>
+            <p class="mt-2">"Perfect. When would you like us out?</p>
+            <p class="text-green-400">1. Today  2) Tomorrow  3) This week"</p>
+          </div>
+          <div class="bg-slate-900 p-4 rounded-lg font-mono text-sm mt-4">
+            <p class="text-orange-400 mb-2">// Confirmation:</p>
+            <p>"You're booked for {{Day}} {{Window}}. Reply RESCHEDULE or CANCEL anytime."</p>
+          </div>
+        </div>
+
+        <!-- B: Web Lead -->
+        <div class="bg-slate-800 rounded-xl p-6">
+          <h3 class="font-bold text-lg mb-4">B) Web Lead / Form Submit SMS</h3>
+          <div class="bg-slate-900 p-4 rounded-lg font-mono text-sm">
+            <p>"Thanks for reaching out to {{BusinessName}}—I can get you scheduled. What service do you need and what ZIP code?"</p>
+          </div>
+        </div>
+
+        <!-- Follow-up -->
+        <div class="bg-slate-800 rounded-xl p-6">
+          <h3 class="font-bold text-lg mb-4">Follow-Up Sequence (if they stop replying)</h3>
+          <ul class="space-y-2 text-sm">
+            <li><span class="text-orange-400">+15 min:</span> "Want me to get you on the schedule? Reply TODAY / TOMORROW / THIS WEEK."</li>
+            <li><span class="text-orange-400">+3 hrs:</span> "I can also schedule a quick callback—what time works?"</li>
+            <li><span class="text-orange-400">+1 day:</span> "Still need help with that {{issue}}? I can book in 30 seconds."</li>
+            <li><span class="text-orange-400">+3 days:</span> "Should I close this request?"</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Routing Rules -->
+  <section class="px-6 py-12 bg-slate-800">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-8">🔀 Routing Rules</h2>
+      
+      <div class="bg-slate-900 rounded-xl p-6">
+        <h3 class="font-bold text-lg mb-4">Emergency Keywords (alert staff immediately):</h3>
+        <div class="flex flex-wrap gap-2 mb-6">
+          <span class="bg-red-600 px-3 py-1 rounded-full text-sm">no heat</span>
+          <span class="bg-red-600 px-3 py-1 rounded-full text-sm">leak</span>
+          <span class="bg-red-600 px-3 py-1 rounded-full text-sm">flood</span>
+          <span class="bg-red-600 px-3 py-1 rounded-full text-sm">sparks</span>
+          <span class="bg-red-600 px-3 py-1 rounded-full text-sm">gas</span>
+          <span class="bg-red-600 px-3 py-1 rounded-full text-sm">smell</span>
+          <span class="bg-red-600 px-3 py-1 rounded-full text-sm">burst</span>
+          <span class="bg-red-600 px-3 py-1 rounded-full text-sm">smoke</span>
+        </div>
+
+        <h3 class="font-bold text-lg mb-4">Other Rules:</h3>
+        <ul class="space-y-2 text-sm">
+          <li>✅ Service area check (by ZIP): if outside area → polite decline + referral</li>
+          <li>✅ After-hours: still book windows for next day</li>
+          <li>✅ Emergency → alert staff + request callback number</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Outreach Method -->
+  <section class="px-6 py-12">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-8">📞 Fastest Outreach: "Missed Call Audit"</h2>
+      
+      <div class="bg-slate-800 rounded-xl p-6">
+        <p class="text-lg mb-4">Call 30 businesses after 5pm. If they miss it, text:</p>
+        <div class="bg-slate-900 p-4 rounded-lg font-mono text-sm">
+          <p>"Hey—tried calling earlier and couldn't get through. That's exactly what I set up: a 24/7 missed-call text-back that turns missed calls into booked jobs. Want a 2-minute demo?"</p>
+        </div>
+        
+        <p class="text-lg mt-6 mb-4">Follow-up if they respond:</p>
+        <div class="bg-slate-900 p-4 rounded-lg font-mono text-sm">
+          <p>"Totally—what calendar do you use (Google Calendar/ServiceTitan/Housecall Pro/etc.) and do you want booking windows or just callbacks?"</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="px-6 py-12 bg-slate-800 text-center">
+    <div class="max-w-2xl mx-auto">
+      <h2 class="text-3xl font-bold mb-4">Ready to Get Started?</h2>
+      <p class="text-slate-300 mb-8">Tell us your niche + calendar tool</p>
+      <a href="https://buy.stripe.com/00w8wPfv94obexN7oVg7e02" class="inline-block bg-orange-500 px-8 py-4 rounded-xl font-bold hover:bg-orange-600">
+        Get Started →
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-700 px-6 py-8 text-center text-slate-400 text-sm">
+    <p>Missed Call → Booked Job © 2026</p>
+  </footer>
+</body>
+</html>
